@@ -8,8 +8,8 @@ VocSegMRI is a multimodal framework that integrates real-time MRI with acoustic 
 
 ## Datasets
 This work uses the following datasets:
-- **USC-75**: Available at [USC SPAN Lab](https://sail.usc.edu/span/75speakers/).
-- **USC-TIMIT**: Available at [USC SPAN Lab](https://sail.usc.edu/span/usc-timit/).
+- **USC-75**: Available at [USC SPAN Lab - USC-75](https://sail.usc.edu/span/75speakers/).
+- **USC-TIMIT**: Available at [USC SPAN Lab - USC-TIMIT](https://sail.usc.edu/span/usc-timit/).
 
 Please refer to the respective dataset pages for access and licensing information.
 
